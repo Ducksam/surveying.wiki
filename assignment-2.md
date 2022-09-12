@@ -13,6 +13,7 @@
 ![{B3ACA41B-5D5A-4EF9-A2FE-040AB9B21DF5}](https://user-images.githubusercontent.com/112858836/189621390-917bc414-880c-40f0-a3f3-f4bd1eedef89.png)
 
 5.export
+
 ![{2D4019C7-DED7-44B8-B1B6-D5F30715B8E7}](https://user-images.githubusercontent.com/112858836/189621485-d4b53d18-287f-41d6-8ca1-09c002938d4b.png)
 
 6.심볼화
