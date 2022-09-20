@@ -6,8 +6,6 @@
 
 * 필수 요소 다운로드
 
-![{2CF51EC4-C344-499F-AADC-4973408333A3}](https://user-images.githubusercontent.com/112858836/191286391-f814afd5-d798-4c0b-9253-030ffe446b43.png)
-
 * 데이터 로드
 ![{C6A0530D-EF0B-4976-BFEA-9BC271E0B140}](https://user-images.githubusercontent.com/112858836/191288661-6c8e1b71-3002-40d0-a75f-81e949806e06.png)
 
